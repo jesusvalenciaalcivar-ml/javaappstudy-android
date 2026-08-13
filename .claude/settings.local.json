@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep -liE \"leccion|lesson|arbol|tree|screen\")",
+      "Bash(./gradlew.bat :app:compileDebugKotlin --console=plain)"
+    ]
+  }
+}
